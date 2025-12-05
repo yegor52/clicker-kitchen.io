@@ -1,0 +1,15 @@
+@use 'normalize';
+@use 'fonts';
+@use 'variables';
+@use 'utils';
+@use 'globals';
+
+@use 'blocks/button-block';
+@use 'blocks/start-menu';
+
+@use 'blocks/background';
+@use 'blocks/header';
+@use 'blocks/clicker';
+@use 'blocks/dialog';
+
+@use 'blocks/shop';

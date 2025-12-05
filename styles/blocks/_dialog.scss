@@ -1,0 +1,337 @@
+@use '../helpers' as *;
+
+.dialog-qwestion {
+    border-radius: rem(50);
+    padding: 0;
+    border: rem(2) solid var(--color-blue-30);
+    // box-shadow: 
+    //     0 rem(10) rem(30) rgba(0, 0, 0, 0.4);
+    
+    animation: dialogAppear 0.2s ease-out;
+    
+    &::backdrop {
+        background-color: rgba(0, 0, 0, 0.5);
+        animation: backdropFadeIn 0.3s ease-out;
+    }
+
+    &__header {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: rem(12) rem(67);
+        background-color: var(--color-blue-20);
+        border-bottom: rem(2) solid var(--color-blue-30);
+
+        &-name {
+            font-size: rem(24);
+            font-weight: 700;
+            color: var(--color-dark)
+        }
+    }
+
+    &__main {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: rem(27) rem(15);
+
+        &-buttons {
+            display: flex;
+            flex-direction: column;
+            gap: rem(10);
+            padding-bottom: rem(7);
+            padding-left: rem(23.5);
+            padding-right: rem(23.5);
+
+            &-buttwin {
+                display: inline-block;
+                text-align: center;
+                background-color: var(--color-light);
+                border-radius: rem(50);
+                padding: rem(8) rem(54);
+                box-shadow: 
+                    rem(0) rem(5) rem(5) rem(0) rgba(0, 0, 0, 0.25);
+                font-size: rem(16);
+
+                @include hover {
+                    background-color: var(--color-blue-30);
+                    box-shadow: 
+                    rem(0) rem(5) rem(5) rem(0) rgba(0, 0, 0, 0.5);
+                    color: var(--color-light)
+                }
+            }
+
+            &-closewin {
+                display: inline-block;
+                text-align: center;
+                background-color: var(--color-grey);
+                border-radius: rem(50);
+                padding: rem(8) rem(54);
+                box-shadow: 
+                    rem(0) rem(5) rem(5) rem(0) rgba(0, 0, 0, 0.25);
+                font-size: rem(16);
+
+                @include hover {
+                    background-color: var(--color-blue-30);
+                    box-shadow: 
+                    rem(0) rem(5) rem(5) rem(0) rgba(0, 0, 0, 0.5);
+                    color: var(--color-light)
+                }
+            }
+        }
+
+        &-text {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding-bottom: rem(15);
+
+            &-item1 {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+            }
+
+            &-item {
+                color: var(--color-black);
+                font-size: 16;
+                font-weight: 500;
+                line-height: 1.4;
+                text-align: justify;
+                align-items: center;
+                width: 100%;
+                // margin-bottom: rem(10);
+
+                &-qw {
+                    padding-top: rem(15);
+                }
+            }
+        }
+
+        &-butt {
+            display: inline-block;
+            text-align: center;
+            background-color: var(--color-light);
+            border-radius: rem(50);
+            padding: rem(8) rem(74);
+            box-shadow: 
+                rem(0) rem(5) rem(5) rem(0) rgba(0, 0, 0, 0.25);
+            font-size: rem(16);
+
+            @include hover {
+                background-color: var(--color-blue-30);
+                box-shadow: 
+                rem(0) rem(5) rem(5) rem(0) rgba(0, 0, 0, 0.5);
+                color: var(--color-light)
+            }
+        }
+    }
+}
+
+@keyframes dialogAppear {
+    from {
+        opacity: 0;
+        transform: translateY(-30px) scale(1);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@keyframes backdropFadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+.dialog-options {
+    border-radius: rem(50);
+    padding: 0;
+    border: rem(2) solid var(--color-blue-30);
+    
+    animation: dialogAppear 0.2s ease-out;
+    
+    &::backdrop {
+        background-color: rgba(0, 0, 0, 0.5);
+        animation: backdropFadeIn 0.3s ease-out;
+    }
+
+    &__header {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: rem(12) rem(67);
+        background-color: var(--color-blue-20);
+        border-bottom: rem(2) solid var(--color-blue-30);
+
+        &-name {
+            font-size: rem(24);
+            font-weight: 700;
+            color: var(--color-dark)
+        }
+    }
+
+    &__sound {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: rem(53) rem(37);
+        gap: rem(30);
+
+        &-icon {
+            size: 100%;
+        }
+    }
+
+    &__main {
+        display: flex;
+        flex-direction: column;
+        gap: rem(10);
+        padding-bottom: rem(44);
+        padding-left: rem(39);
+        padding-right: rem(39);
+
+        &-save {
+            display: inline-block;
+            text-align: center;
+            background-color: var(--color-light);
+            border-radius: rem(50);
+            padding: rem(8) rem(54);
+            box-shadow: 
+                rem(0) rem(5) rem(5) rem(0) rgba(0, 0, 0, 0.25);
+            font-size: rem(16);
+
+            @include hover {
+                background-color: var(--color-blue-30);
+                box-shadow: 
+                rem(0) rem(5) rem(5) rem(0) rgba(0, 0, 0, 0.5);
+                color: var(--color-light)
+            }
+        }
+        
+
+        &-close {
+            display: inline-block;
+            text-align: center;
+            background-color: var(--color-grey);
+            border-radius: rem(50);
+            padding: rem(8) rem(54);
+            box-shadow: 
+                rem(0) rem(5) rem(5) rem(0) rgba(0, 0, 0, 0.25);
+            font-size: rem(16);
+
+            @include hover {
+                background-color: var(--color-blue-30);
+                box-shadow: 
+                rem(0) rem(5) rem(5) rem(0) rgba(0, 0, 0, 0.5);
+                color: var(--color-light)
+            }
+        }
+
+        &-closewin {
+            display: inline-block;
+            text-align: center;
+            background-color: var(--color-light);
+            border-radius: rem(50);
+            padding: rem(8) rem(54);
+            min-width: rem(205);
+            box-shadow: 
+                rem(0) rem(5) rem(5) rem(0) rgba(0, 0, 0, 0.25);
+            font-size: rem(16);
+
+            @include hover {
+                background-color: var(--color-blue-30);
+                box-shadow: 
+                rem(0) rem(5) rem(5) rem(0) rgba(0, 0, 0, 0.5);
+                color: var(--color-light)
+            }
+        }
+    }
+
+     &__sound-switch {
+        position: relative;
+        display: inline-block;
+        width: rem(125);
+        height: rem(26);
+
+        &__input {
+            opacity: 0;
+            width: 0;
+            height: 0;
+
+            &:checked + .dialog-options__sound-switch__slider {
+                background-color: var(--color-blue-10);
+                
+                .dialog-options__sound-switch__text-on {
+                    opacity: 1;
+                }
+                
+                .dialog-options__sound-switch__text-off {
+                    opacity: 0;
+                }
+            }
+
+            &:checked + .dialog-options__sound-switch__slider:before {
+                transform: translateX(rem(59)); 
+            }
+        }
+
+        &__slider {
+            position: absolute;
+            cursor: pointer;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-color: var(--color-blue-10);
+            transition: .4s;
+            border-radius: rem(26);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 rem(10);
+            font-size: rem(16);
+            font-weight: 700;
+            color: var(--color-blue-40);
+            overflow: hidden;
+
+            &:before {
+                position: absolute;
+                content: "";
+                height: rem(25);
+                width: rem(66);
+                left: rem(0.5);
+                bottom: rem(0.5);
+                background-color: var(--color-blue-40);
+                transition: .4s;
+                border-radius: rem(25);
+                z-index: 2;
+                box-shadow: 0 rem(2) rem(4) rgba(0, 0, 0, 0.2);
+            }
+        }
+
+        &__text-on,
+        &__text-off {
+            position: relative;
+            z-index: 3;
+            transition: opacity 0.3s ease;
+            line-height: 1;
+            font-size: rem(11);
+        }
+
+        &__text-on {
+            opacity: 0;
+            margin-left: rem(8);
+        }
+
+        &__text-off {
+            opacity: 1;
+            margin-right: rem(8);
+        }
+    }
+}

@@ -1,0 +1,63 @@
+@use '../helpers' as *;
+
+.clicker {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: rem(145);
+    width: 100vw;
+    height: 100vh; 
+    position: fixed; 
+    top: 0;
+    left: 0;
+    z-index: 1;
+
+    &__record {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        min-width: rem(200);
+        text-align: center;
+
+        &-name {
+            font-size: rem(36);
+            font-weight: 600;
+        }
+
+        &-number {
+            font-size: rem(36);
+            font-weight: 600;
+            min-width: rem(120); 
+            text-align: center;
+            font-variant-numeric: tabular-nums;
+        }
+    }
+
+    &__main {
+        // background-image: var(--click-image-1);
+        background-size: cover;
+        border-radius: 50%;
+        transition: transform 0.1s ease;
+        flex-shrink: 0;
+        box-shadow: 
+            rem(0) rem(10) rem(10) rem(0) rgba(0, 0, 0, 0.25);
+
+        @include square(rem(350));
+
+        &:active {
+            transform: scale(1.05);
+            box-shadow: 
+                rem(0) rem(15) rem(15) rem(0) rgba(0, 0, 0, 0.25);
+        }
+    }
+
+    &__result {
+        font-size: rem(54);
+        font-weight: 700;
+        min-width: rem(200); 
+        text-align: center;
+        font-variant-numeric: tabular-nums;
+    }
+}

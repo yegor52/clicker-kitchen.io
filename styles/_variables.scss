@@ -1,0 +1,31 @@
+@use 'helpers' as *;
+
+:root {
+    --color-light: #F4F4F4;
+
+    --color-grey: #D0D0D0;
+
+    --color-light-blue: #E0E7ED;
+    --color-blue-10: #B2CBDD;
+    --color-blue-20: #A1B7C7;
+    --color-blue-30: #758997;
+    --color-blue-40: #677986;
+
+    --color-dark: #383838;
+
+    --color-black: #000000;
+
+    --border: #{rem(1)} solid var(--color-dark-15);
+
+    --transition-duration: 0.2s;
+
+    --font-family-base: 'Montserrat', sans-serif;
+
+    --background-10: url(/images/bg1.png);
+
+    // --click-image-1: url(/icons/skin1.svg);
+    // --click-image-2: url(/icons/skin2.svg);
+    // --click-image-3: url(/icons/skin3.svg);
+    // --click-image-4: url(/icons/skin4.svg);
+    // --click-image-5: url(/icons/skin5.svg);
+}

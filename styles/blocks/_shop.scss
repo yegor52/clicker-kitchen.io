@@ -1,0 +1,120 @@
+@use '../helpers' as *;
+
+.shop {
+    &-main {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: rem(142);
+        width: 100%;
+        padding: rem(52) rem(140);
+    }
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: rem(142);
+    width: 100%;
+    background-color: var(--color-light-blue);
+    padding-bottom: rem(148);
+    border-radius: rem(50);
+
+    &__buttons {
+        display: flex;
+        width: 100%;
+        height: rem(55);
+
+        &-skins,
+        &-fon,
+        &-buff {
+            flex: 1;
+            min-width: 0;
+            background-color: var(--color-blue-20);
+            color: var(--color-blue-40);
+            border: var(--color-blue-30) solid rem(1)
+        }
+
+        &-skins {
+            border-top-left-radius: rem(50); 
+        }
+
+        &-buff {
+            border-top-right-radius: rem(50); 
+        }
+    }
+
+    &__catalog {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        &-list {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            gap: rem(55);
+            
+            &-item {
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                gap: rem(25);
+
+                &-img {
+                    @include square(rem(190))
+                }
+
+                &-price {
+                    font-size: rem(24);
+                    font-weight: 700;
+                }
+
+                &-butt {
+                    display: inline-block;
+                    text-align: center;
+                    background-color: var(--color-light);
+                    border-radius: rem(50);
+                    max-width: rem(160);
+                    max-height: rem(45);
+                    padding: rem(10) rem(35);
+                    line-height: rem(25);
+                    box-shadow: 
+                        rem(0) rem(5) rem(5) rem(0) rgba(0, 0, 0, 0.25);
+
+                    @include hover {
+                        background-color: var(--color-blue-30);
+                        box-shadow: 
+                        rem(0) rem(5) rem(5) rem(0) rgba(0, 0, 0, 0.5);
+                    }
+                }
+            }
+        }
+    }
+}
+
+.ch {
+  padding: rem(10) rem(24);  
+}
+
+.is-active {
+    flex: 1;
+    min-width: 0;
+    background-color: var(--color-blue-40);
+    color: var(--color-light);
+    border: var(--color-blue-30) solid rem(1);
+}
+
+.is-checked {
+    background-color: var(--color-blue-20) !important;
+
+    @include hover {
+        background-color: var(--color-blue-20);
+        box-shadow: 
+                        rem(0) rem(5) rem(5) rem(0) rgba(0, 0, 0, 0.25);
+    }
+}
+

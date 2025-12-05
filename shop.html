@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clicker play</title>
+     <link rel="stylesheet" href="/styles/main.css"/>
+    <script src="/scripts/shop.js" type="module" defer></script>
+</head>
+<body>
+    <header class="header">
+        <div class="header__back">
+             <a href="game.html" class="header__back-link">назад</a>
+        </div>
+        <div class="balance">
+            <div class="balance__name">баланс:</div>
+            <div class="balance__size" data-js-balance>0</div>
+        </div>
+    </header>
+
+    <dialog class="dialog-qwestion" data-js-dialog-error>
+        <div class="dialog-qwestion__header">
+            <p class="dialog-qwestion__header-name">ошибка</p>
+        </div>
+        <div class="dialog-qwestion__main">
+            <ul class="dialog-qwestion__main-text">
+                <li class="dialog-qwestion__main-text-item">Недостаточно средств</li>
+            </ul>
+            <button class="dialog-qwestion__main-butt" data-js-dialog-error-close>ок</button>
+        </div>
+    </dialog>
+
+    <dialog class="dialog-qwestion" data-js-dialog-win>
+        <div class="dialog-qwestion__header">
+            <p class="dialog-qwestion__header-name">победа</p>
+        </div>
+        <div class="dialog-qwestion__main">
+            <ul class="dialog-qwestion__main-text">
+                <li class="dialog-qwestion__main-text-item1">Вы прошли игру!</li>
+                <li class="dialog-qwestion__main-text-item1">Поздравляем!</li>
+                <li class="dialog-qwestion__main-text-item-qw">Хотите начать заново?</li>
+            </ul>
+            <div class="dialog-qwestion__main-buttons">
+                <button class="dialog-qwestion__main-buttons-buttwin" data-js-dialog-newgame>новая игра</button>
+                <button class="dialog-qwestion__main-buttons-closewin" data-js-dialog-win-close>закрыть</button>
+            </div>
+        </div>
+    </dialog>
+
+    <div class="shop-main">
+        <div class="shop container">
+            <div class="shop__buttons">
+                <button class="shop__buttons-skins is-active" data-js-button-skin>скины</button>
+                <button class="shop__buttons-fon" data-js-button-fon>фоны</button>
+                <button class="shop__buttons-buff" data-js-button-buff>улучшения</button>
+            </div>
+            <div class="shop__catalog" data-js-catalog-skin>
+                <ul class="shop__catalog-list">
+                    <li class="shop__catalog-list-item">
+                        <img src="/icons/skin1.svg" alt="" class="shop__catalog-list-item-img">
+                        <div class="shop__catalog-list-item-price" data-js-skin1-price></div>
+                        <button class="shop__catalog-list-item-butt ch" data-js-skin1-check>выбрано</button>
+                    </li>
+                    <li class="shop__catalog-list-item">
+                        <img src="/icons/skin2.svg" alt="" class="shop__catalog-list-item-img">
+                        <div class="shop__catalog-list-item-price" data-js-skin2-price></div>
+                        <button class="shop__catalog-list-item-butt" data-js-buy-skin2>купить</button>
+                        <button class="shop__catalog-list-item-butt ch" data-js-skin2-check>выбрать</button>
+                    </li>
+                    <li class="shop__catalog-list-item">
+                        <img src="/icons/skin3.svg" alt="" class="shop__catalog-list-item-img">
+                        <div class="shop__catalog-list-item-price" data-js-skin3-price></div>
+                        <button class="shop__catalog-list-item-butt" data-js-buy-skin3>купить</button>
+                        <button class="shop__catalog-list-item-butt ch" data-js-skin3-check>выбрать</button>
+                    </li>
+                    <li class="shop__catalog-list-item">
+                        <img src="/icons/skin4.svg" alt="" class="shop__catalog-list-item-img">
+                        <div class="shop__catalog-list-item-price" data-js-skin4-price></div>
+                        <button class="shop__catalog-list-item-butt" data-js-buy-skin4>купить</button>
+                        <button class="shop__catalog-list-item-butt ch" data-js-skin4-check>выбрать</button>
+                    </li>
+                    <li class="shop__catalog-list-item">
+                        <img src="/icons/skin5.svg" alt="" class="shop__catalog-list-item-img">
+                        <div class="shop__catalog-list-item-price" data-js-skin5-price></div>
+                        <button class="shop__catalog-list-item-butt" data-js-buy-skin5>купить</button>
+                        <button class="shop__catalog-list-item-butt ch" data-js-skin5-check>выбрать</button>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="shop__catalog visually-hidden" data-js-catalog-fon>
+                <ul class="shop__catalog-list">
+                    <li class="shop__catalog-list-item">
+                        <img src="/icons/fon1.svg" alt="" class="shop__catalog-list-item-img">
+                        <div class="shop__catalog-list-item-price" data-js-fon1-price></div>
+                        <button class="shop__catalog-list-item-butt ch" data-js-fon1-check>выбрано</button>
+                    </li>
+                    <li class="shop__catalog-list-item">
+                        <img src="/icons/fon2.svg" alt="" class="shop__catalog-list-item-img">
+                        <div class="shop__catalog-list-item-price" data-js-fon2-price></div>
+                        <button class="shop__catalog-list-item-butt ch" data-js-fon2-check>выбрать</button>
+                        <button class="shop__catalog-list-item-butt" data-js-buy-fon2>купить</button>
+                    </li>
+                    <li class="shop__catalog-list-item">
+                        <img src="/icons/fon3.svg" alt="" class="shop__catalog-list-item-img">
+                        <div class="shop__catalog-list-item-price" data-js-fon3-price></div>
+                        <button class="shop__catalog-list-item-butt ch" data-js-fon3-check>выбрать</button>
+                        <button class="shop__catalog-list-item-butt" data-js-buy-fon3>купить</button>
+                    </li>
+                    <li class="shop__catalog-list-item">
+                        <img src="/icons/fon4.svg" alt="" class="shop__catalog-list-item-img">
+                        <div class="shop__catalog-list-item-price" data-js-fon4-price></div>
+                        <button class="shop__catalog-list-item-butt ch" data-js-fon4-check>выбрать</button>
+                        <button class="shop__catalog-list-item-butt" data-js-buy-fon4>купить</button>
+                    </li>
+                    <li class="shop__catalog-list-item">
+                        <img src="/icons/fon5.svg" alt="" class="shop__catalog-list-item-img">
+                        <div class="shop__catalog-list-item-price" data-js-fon5-price></div>
+                        <button class="shop__catalog-list-item-butt ch" data-js-fon5-check>выбрать</button>
+                        <button class="shop__catalog-list-item-butt" data-js-buy-fon5>купить</button>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="shop__catalog visually-hidden" data-js-catalog-buff>
+                <ul class="shop__catalog-list">
+                    <li class="shop__catalog-list-item">
+                        <img src="/images/buff1.svg" alt="" class="shop__catalog-list-item-img">
+                        <div class="shop__catalog-list-item-price" data-js-buff1-price></div>
+                        <button class="shop__catalog-list-item-butt" data-js-buy-buff1>купить</button>
+                        <button class="shop__catalog-list-item-butt ch" data-js-buff1-check>выбрать</button>
+                    </li>
+                    <li class="shop__catalog-list-item">
+                        <img src="/images/buff2.svg" alt="" class="shop__catalog-list-item-img">
+                        <div class="shop__catalog-list-item-price" data-js-buff2-price></div>
+                        <button class="shop__catalog-list-item-butt" data-js-buy-buff2>купить</button>
+                        <button class="shop__catalog-list-item-butt ch" data-js-buff2-check>выбрать</button>
+                    </li>
+                    <li class="shop__catalog-list-item">
+                        <img src="/images/buff3.svg" alt="" class="shop__catalog-list-item-img">
+                        <div class="shop__catalog-list-item-price" data-js-buff3-price></div>
+                        <button class="shop__catalog-list-item-butt" data-js-buy-buff3>купить</button>
+                        <button class="shop__catalog-list-item-butt ch" data-js-buff3-check>выбрать</button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

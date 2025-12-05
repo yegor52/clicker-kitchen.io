@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clicker play</title>
+     <link rel="stylesheet" href="/styles/main.css"/>
+    <script src="/scripts/main.js" type="module" defer></script>
+</head>
+<body class="background-image" data-js-background>
+    <div></div>
+    <header class="header">
+        <div class="header__back">
+             <a href="index.html" class="header__back-link">назад</a>
+        </div>
+        <nav class="header__menu">
+            <ul class="header__menu-list">
+                <li class="header__menu_item">
+                    <a href="shop.html" class="header__menu-button shop-icon"></a>
+                </li>
+                <li class="header__menu_item">
+                    <a href="javascript:void(0)" class="header__menu-button options-icon" data-js-settings-button></a>
+                </li>
+                <li class="header__menu_item">
+                    <a href="javascript:void(0)" class="header__menu-button qwestion-icon" data-js-question-button></a>
+                </li>
+        </nav>
+    </header>
+
+    <dialog class="dialog-qwestion" data-js-dialog-win>
+        <div class="dialog-qwestion__header">
+            <p class="dialog-qwestion__header-name">победа</p>
+        </div>
+        <div class="dialog-qwestion__main">
+            <ul class="dialog-qwestion__main-text">
+                <li class="dialog-qwestion__main-text-item1">Вы прошли игру!</li>
+                <li class="dialog-qwestion__main-text-item1">Поздравляем!</li>
+                <li class="dialog-qwestion__main-text-item-qw">Хотите начать заново?</li>
+            </ul>
+            <div class="dialog-qwestion__main-buttons">
+                <button class="dialog-qwestion__main-buttons-buttwin" data-js-dialog-newgame>новая игра</button>
+                <button class="dialog-qwestion__main-buttons-closewin" data-js-dialog-win-close>закрыть</button>
+            </div>
+        </div>
+    </dialog>
+
+    <dialog class="dialog-qwestion" data-js-dialog-qwestion>
+        <div class="dialog-qwestion__header">
+            <p class="dialog-qwestion__header-name">правила</p>
+        </div>
+        <div class="dialog-qwestion__main">
+            <ul class="dialog-qwestion__main-text">
+                <li class="dialog-qwestion__main-text-item">1. Кликайте и получайте очки</li>
+                <li class="dialog-qwestion__main-text-item">2. Покупайте скины и фоны</li>
+                <li class="dialog-qwestion__main-text-item">3. Когда все элементы будут <br>     открыты, и счёт достигнет <br>   10 000 - игра считается <br>пройденной</li>
+            </ul>
+            <button class="dialog-qwestion__main-butt" data-js-dialog-qwestion-close>играть</button>
+        </div>
+    </dialog>
+
+    <dialog class="dialog-options" data-js-dialog-options>
+        <div class="dialog-options__header">
+            <p class="dialog-options__header-name">настройки</p>
+        </div>
+        <div class="dialog-options__sound">
+            <img src="/icons/sound.svg" alt="" class="dialog-options__sound-icon">
+            <label class="dialog-options__sound-switch">
+                <input type="checkbox" class="dialog-options__sound-switch__input" data-js-sound-toggle checked>
+                <span class="dialog-options__sound-switch__slider">
+                    <span class="dialog-options__sound-switch__text-on">вкл</span>
+                    <span class="dialog-options__sound-switch__text-off">выкл</span>
+                </span>
+            </label>
+        </div>
+        <div class="dialog-options__main">
+            <button class="dialog-options__main-save" data-js-save-options>сохранить</button>
+            <button class="dialog-options__main-close" data-js-dialog-setting-close>закрыть</button>
+        </div>
+    </dialog>
+
+    <div class="clicker" data-js-root>
+        <div class="clicker__record">
+            <div class="clicker__record-name">рекорд</div>
+            <div class="clicker__record-number" data-js-record>10000</div>
+        </div>
+        <div class="clicker__main" data-js-main></div>
+        <div class="clicker__result" data-js-result></div>
+    </div>
+</body>
+</html>

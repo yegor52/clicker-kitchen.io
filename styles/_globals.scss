@@ -1,0 +1,69 @@
+@use 'helpers' as *;
+
+html {
+    &.is-lock {
+        overflow: hidden;
+    }
+}
+
+body {
+    display: flex;
+    position: relative;
+    width: 100vw;
+    flex-direction: column;
+    font-family: var(--font-family-base);
+    color: var(--color-dark);  
+    background-color: var(--color-blue-10); 
+    // overflow: hidden;
+}
+
+main {
+    flex-grow: 1;
+}
+
+h1 {
+    font-size: rem(64);
+}
+
+h1, .h1,
+h2, .h2 {
+    font-weight: 700;
+}
+
+h3 {
+    font-weight: 600;
+}
+
+a {
+    &[class] {
+        text-decoration: none;
+    }
+}
+
+a,
+button,
+label,
+input,
+textarea,
+select,
+svg * {
+    transition-duration: var(--transition-duration);
+}
+
+a,
+button {
+    font-size: rem(24);
+    font-weight: 700;
+    color: var(--color-dark);
+    
+    &[aria-label] {
+        position: relative;
+
+        &::before {
+            @include abs-center;
+            @include square(rem(44));
+
+            content: '';
+        }
+    }
+}

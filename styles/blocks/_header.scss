@@ -1,0 +1,95 @@
+@use '../helpers' as *;
+
+.header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: rem(40) rem(140);
+    z-index: 10;
+
+    &__back {
+        padding-top: rem(10);
+        padding-bottom: rem(10);
+
+        &-link {
+            display: flex;
+            text-align: center;
+            align-items: center;
+            max-width: rem(160);
+            max-height: rem(45);
+            background-color: var(--color-light);
+            border-radius: rem(50);
+            padding: rem(13) rem(30);
+            box-shadow: 
+                rem(0) rem(5) rem(5) rem(0) rgba(0, 0, 0, 0.25);
+            
+            @include hover {
+                background-color: var(--color-blue-30);
+                box-shadow: 
+                rem(0) rem(5) rem(5) rem(0) rgba(0, 0, 0, 0.5);
+            }
+        }
+    }
+
+    &__menu-list {
+        display: flex;
+        gap: rem(25);
+        list-style: none;
+        margin: 0;
+        padding: 0;
+    }
+
+    &__menu_item {
+        display: flex;
+    }
+
+    &__menu-button {
+        width: rem(65);
+        height: rem(65);
+        background-color: var(--color-light);
+        border: none;
+        border-radius: 40%;
+        box-shadow: rem(0) rem(5) rem(5) rem(0) rgba(0, 0, 0, 0.25);
+        cursor: pointer;
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: 60% 60%;
+
+        @include hover {
+            background-color: var(--color-blue-30);
+            box-shadow: 
+            rem(0) rem(5) rem(5) rem(0) rgba(0, 0, 0, 0.5);
+        }
+    }
+}
+
+.shop-icon {
+    background-image: url(/icons/1.svg);
+}
+
+.options-icon {
+    background-image: url(/icons/2.svg);
+}
+
+.qwestion-icon {
+    background-image: url(/icons/3.svg);
+}
+
+.balance {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    &__name {
+        font-size: rem(32);
+        font-weight: 800;
+        padding-right: rem(10);
+    }
+
+    &__size {
+        font-size: rem(32);
+        font-weight: 800;
+    }
+}
+

@@ -1,0 +1,25 @@
+@use '../helpers' as *;
+
+.button-block {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-top: rem(40);
+    gap: rem(20);
+
+    &__item {
+        display: inline-block;
+        text-align: center;
+        background-color: var(--color-light);
+        border-radius: rem(50);
+        padding: rem(13) rem(108);
+        box-shadow: 
+            rem(0) rem(5) rem(5) rem(0) rgba(0, 0, 0, 0.25);
+
+        @include hover {
+            background-color: var(--color-blue-30);
+            box-shadow: 
+            rem(0) rem(5) rem(5) rem(0) rgba(0, 0, 0, 0.5);
+        }
+    }
+}
