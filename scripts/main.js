@@ -35,44 +35,44 @@ class Clicker {
     skinBackground = () => {
         switch(+this.skin) {
             case 0:
-                this.clickButtonElement.style.backgroundImage = "url('/icons/skin1.svg')";
+                this.clickButtonElement.style.backgroundImage = "url('icons/skin1.svg')";
                 break;
             case 1:
-                this.clickButtonElement.style.backgroundImage = "url('/icons/skin2.svg')";
+                this.clickButtonElement.style.backgroundImage = "url('icons/skin2.svg')";
                 break;
             case 2:
-                this.clickButtonElement.style.backgroundImage = "url('/icons/skin3.svg')";
+                this.clickButtonElement.style.backgroundImage = "url('icons/skin3.svg')";
                 break;
             case 3:
-                this.clickButtonElement.style.backgroundImage = "url('/icons/skin4.svg')";
+                this.clickButtonElement.style.backgroundImage = "url('icons/skin4.svg')";
                 break;
             case 4:
-                this.clickButtonElement.style.backgroundImage = "url('/icons/skin5.svg')";
+                this.clickButtonElement.style.backgroundImage = "url('icons/skin5.svg')";
                 break;
             default:
-                this.clickButtonElement.style.backgroundImage = "url('/icons/skin1.svg')";
+                this.clickButtonElement.style.backgroundImage = "url('icons/skin1.svg')";
         }
     }
 
     backgroundApply = () => {
         switch(+this.backgroundLoc) {
             case 0:
-                this.backgroundElement.style.backgroundImage = "url('/images/bg1.png')";
+                this.backgroundElement.style.backgroundImage = "url('images/bg1.png')";
                 break;
             case 1:
-                this.backgroundElement.style.backgroundImage = "url('/images/bg2.png')";
+                this.backgroundElement.style.backgroundImage = "url('images/bg2.png')";
                 break;
             case 2:
-                this.backgroundElement.style.backgroundImage = "url('/images/bg3.png')";
+                this.backgroundElement.style.backgroundImage = "url('images/bg3.png')";
                 break;
             case 3:
-                this.backgroundElement.style.backgroundImage = "url('/images/bg4.png')";
+                this.backgroundElement.style.backgroundImage = "url('images/bg4.png')";
                 break;
             case 4:
-                this.backgroundElement.style.backgroundImage = "url('/images/bg5.png')";
+                this.backgroundElement.style.backgroundImage = "url('images/bg5.png')";
                 break;
             default:
-                this.backgroundElement.style.backgroundImage = "url('/images/bg1.png')";
+                this.backgroundElement.style.backgroundImage = "url('images/bg1.png')";
         }
     }
 
@@ -189,12 +189,12 @@ class DialogManager {
         const purchasedFons = JSON.parse(localStorage.getItem('purchasedFons')) || [];
         const purchasedBuffs = JSON.parse(localStorage.getItem('purchasedBuffs')) || [];
 
-        console.log('Checking win conditions:', {
-            clickerResult,
-            skinsCount: purchasedSkins.length,
-            fonsCount: purchasedFons.length,
-            buffsCount: purchasedBuffs.length
-        });
+        // console.log('Checking win conditions:', {
+        //     clickerResult,
+        //     skinsCount: purchasedSkins.length,
+        //     fonsCount: purchasedFons.length,
+        //     buffsCount: purchasedBuffs.length
+        // });
 
         const hasEnoughClicks = clickerResult >= 10000;
         const hasAllSkins = purchasedSkins.length >= 5;
@@ -319,14 +319,14 @@ class Sound {
         this.clickButtonElement = document.querySelector(this.selectors.root)
         
         this.sounds = {
-            0: new Audio('/sound/sound1.mp3'),
-            1: new Audio('/sound/sound2.mp3'),
-            2: new Audio('/sound/sound3.mp3'),
-            3: new Audio('/sound/sound4.mp3'),
-            4: new Audio('/sound/sound5.mp3'),
+            0: new Audio('sound/sound1.mp3'),
+            1: new Audio('sound/sound2.mp3'),
+            2: new Audio('sound/sound3.mp3'),
+            3: new Audio('sound/sound4.mp3'),
+            4: new Audio('sound/sound5.mp3'),
         }
 
-        this.backgroundMusic = new Audio('/sound/music2.mp3')
+        this.backgroundMusic = new Audio('sound/music2.mp3')
         this.backgroundMusic.loop = true
         this.backgroundMusic.volume = 0.5
 

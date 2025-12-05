@@ -693,7 +693,7 @@ class Buff {
 
 class BackgroundMusic {
     constructor() {
-        this.backgroundMusic = new Audio('/sound/shop.mp3')
+        this.backgroundMusic = new Audio('sound/shop.mp3')
         this.backgroundMusic.loop = true
         this.backgroundMusic.volume = 0.5
 

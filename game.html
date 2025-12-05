@@ -4,8 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Clicker play</title>
-     <link rel="stylesheet" href="/styles/main.css"/>
-    <script src="/scripts/main.js" type="module" defer></script>
+     <link rel="stylesheet" href="styles/main.css"/>
+    <!-- <script src="/scripts/main.js"  defer></script> -->
 </head>
 <body class="background-image" data-js-background>
     <div></div>
@@ -63,7 +63,7 @@
             <p class="dialog-options__header-name">настройки</p>
         </div>
         <div class="dialog-options__sound">
-            <img src="/icons/sound.svg" alt="" class="dialog-options__sound-icon">
+            <img src="icons/sound.svg" alt="" class="dialog-options__sound-icon">
             <label class="dialog-options__sound-switch">
                 <input type="checkbox" class="dialog-options__sound-switch__input" data-js-sound-toggle checked>
                 <span class="dialog-options__sound-switch__slider">
@@ -86,5 +86,7 @@
         <div class="clicker__main" data-js-main></div>
         <div class="clicker__result" data-js-result></div>
     </div>
+
+    <script src="scripts/main.js"></script>
 </body>
 </html>
